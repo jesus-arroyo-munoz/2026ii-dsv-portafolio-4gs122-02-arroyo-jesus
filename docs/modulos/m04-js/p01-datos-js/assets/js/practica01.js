@@ -49,7 +49,7 @@ const deLaCategoria = SERVICIOS.filter((servicio) => servicio.categoria === CATE
 const precios = [18, 22];
 const textos = precios.map((p) => `B/. ${p}`); // ["B/. 18", "B/. 22"]
 const { nombre, duracionMin } = SERVICIOS[0];
-console.log(nombre, duracionMin); // "Consulta general" 30
+
 const lineas = deLaCategoria.map(({ nombre, precioPerro, precioGato, duracionMin }) =>
   `${nombre} · perro ${formatearPrecio(precioPerro)} · gato ${formatearPrecio(precioGato)} · ${duracionMin} min`
 );
@@ -140,5 +140,5 @@ for (const [mascota, codigo, fecha] of solicitudes) {
   }
 }
 
-// Mensaje provisional: bórralo cuando completes el paso 1.
+
 
