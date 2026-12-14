@@ -10,7 +10,7 @@
     {"codigo": "VAC-04", "nombre": "Vacuna contra la tos de las perreras", "categoria": "vacunas", "precioPerro": 20, "precioGato": null, "duracionMin": 15},
     {"codigo": "PRE-01", "nombre": "Desparasitación", "categoria": "prevención", "precioPerro": 12, "precioGato": 10, "duracionMin": 15},
     {"codigo": "EST-01", "nombre": "Baño y corte", "categoria": "estética", "precioPerro": 30, "precioGato": 28, "duracionMin": 60},
-    {"codigo": "CIR-01", "nombre": "Esterilización", "categoria": "cirugía", "precioPerro": 120, "precioGato": 80, "duracionMin": 90},
+    {"codigo": "CIR-01", "nombre": "Esterilización", "categoria": "cirugía", "precioPerro": 120, "precioGato": 80, "duracionMin": 90}
   ]
 }
 
